@@ -1,0 +1,77 @@
+@import "tailwindcss";
+@import "../styles/base.css";
+
+@theme {
+    --color-midnight: #08060f;
+    --color-aurora: #c4b5fd;
+    --color-blush: #fce7f3;
+    --color-opal: #ddd6fe;
+    --color-rose: #f0abce;
+    --color-rose-deep: #e879a8;
+    --color-wine: #1a0f1e;
+    --color-glass: rgba(255, 255, 255, 0.06);
+
+    --shadow-glow: 0 0 80px rgba(232, 121, 168, 0.12);
+    --shadow-soft: 0 20px 60px rgba(0, 0, 0, 0.25);
+    --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.2);
+
+    --background-image-dream: linear-gradient(180deg, #0a0612 0%, #120a18 50%, #0d0814 100%);
+
+    --font-serif: var(--font-cormorant), Georgia, serif;
+    --font-display: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+    color-scheme: dark;
+    font-family: var(--font-display);
+    background-color: #0a0612;
+    color: #faf5ff;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-color: #0a0612;
+    color: #faf5ff;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+img,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+::selection {
+    background: rgba(240, 171, 206, 0.35);
+    color: #fff;
+}
+
+/* Romantic text gradient utility */
+.text-love {
+    background: linear-gradient(135deg, #fce7f3 0%, #f0abce 50%, #e879a8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+#nprogress .bar {
+    background: #f0abce;
+}
