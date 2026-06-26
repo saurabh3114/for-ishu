@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import Lottie from "lottie-react";
+import { LottiePlayer } from "@/components/ui/LottiePlayer";
 import { Button } from "@/components/ui/button";
 import { heroData, herName } from "@/lib/data";
 import { introLottie } from "@/lib/introAnimation";
@@ -14,7 +14,7 @@ export function HeroSection() {
         >
             <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
                 <div className="h-[min(90vw,600px)] w-[min(90vw,600px)] opacity-20">
-                    <Lottie animationData={introLottie} loop autoplay />
+                    <LottiePlayer animationData={introLottie} loop autoplay className="h-full w-full" />
                 </div>
             </div>
 

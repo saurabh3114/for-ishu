@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Inter } from "next/font/google";
 import "./globals.css";
 import { siteMetadata } from "@/lib/metadata";
+import { ClientProviders } from "@/components/providers/ClientProviders";
 
 const inter = Inter({
     subsets: ["latin"],
@@ -50,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     return (
         <html lang="en" suppressHydrationWarning className={`${inter.variable} ${cormorant.variable}`}>
             <body className="min-h-screen bg-dream font-display text-white antialiased">
-                {children}
+                <ClientProviders>{children}</ClientProviders>
             </body>
         </html>
     );

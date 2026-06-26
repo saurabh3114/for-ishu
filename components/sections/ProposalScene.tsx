@@ -55,7 +55,14 @@ function Celebration({ onDone }: { onDone: () => void }) {
                     {herName}, you just made me the happiest person alive.
                 </p>
                 <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:justify-center">
-                    <Button variant="love" as="a" href="#music" onClick={onDone}>
+                    <Button
+                        variant="love"
+                        type="button"
+                        onClick={() => {
+                            onDone();
+                            document.querySelector("#music")?.scrollIntoView({ behavior: "smooth" });
+                        }}
+                    >
                         Play our song ♡
                     </Button>
                     <Button variant="ghost" onClick={onDone}>

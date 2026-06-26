@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { useLenis } from "@/hooks/useLenis";
 import { AmbientGlow } from "@/components/ui/ambient";
 import { Nav } from "@/components/ui/nav";
@@ -17,6 +17,8 @@ import { PasswordScreen } from "@/components/sections/PasswordScreen";
 export default function Page() {
     const [unlocked, setUnlocked] = useState(false);
 
+    const handleUnlock = useCallback(() => setUnlocked(true), []);
+
     useLenis();
 
     useEffect(() => {
@@ -26,7 +28,7 @@ export default function Page() {
 
     return (
         <>
-            {!unlocked && <PasswordScreen onUnlock={() => setUnlocked(true)} />}
+            {!unlocked && <PasswordScreen onUnlock={handleUnlock} />}
             <AmbientGlow />
             <Nav />
             <main className="relative z-10 w-full">

@@ -7,9 +7,9 @@ export const herName = "Ishu";
  */
 export const spotifyShareUrl =
     process.env.NEXT_PUBLIC_SPOTIFY_URL ??
-    "https://open.spotify.com/playlist/37i9dQZF1DX50ecjW00M8n";
+    "https://open.spotify.com/track/5oawoLU9YcoXDIoKx00U9a";
 
-export const spotifyLabel = "Our Love Playlist";
+export const spotifyLabel = "i love you — Billie Eilish";
 
 export const heroData = {
     title: "Ishu, you are my entire universe.",

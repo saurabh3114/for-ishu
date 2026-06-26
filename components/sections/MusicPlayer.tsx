@@ -12,8 +12,8 @@ export function MusicPlayer() {
         <Section id="music" variant="highlight">
             <SectionHeader
                 eyebrow="Our song"
-                title={`A melody for ${herName}`}
-                description="Press play on Spotify — our song, just for you."
+                title="i love you"
+                description={`This song is for you, ${herName}. Press play and feel every word.`}
             />
 
             <motion.div
